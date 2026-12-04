@@ -38,6 +38,21 @@
 
 _(把下一次改动的条目写在这里,发版时把标题改成版本号与日期)_
 
+## [0.5.1] - 2026-12-04
+
+### 变更
+- **仓库转移至 CeruleanCode 组织**：GitHub 仓库 `having5548/dsh-backup` → `CeruleanCode/dsh-backup`,`package.json` 的 `repository` / `bugs` / `homepage`、两个 README 的 CI 徽章与安装命令、Issue 模板的讨论区链接同步改为组织地址。npm 包名保持 `@having5548/dsh-backup` 不变(unscoped `dsh-backup` 已被他人占用,见 AGENTS.md)。本次改动仅为元数据与文档,不触碰运行时代码;发 0.5.1 是为了让 npm 拉到新的仓库元数据。
+
+### 修复
+- **README 安装命令指向的通用资产缺失**：安装命令引用 `releases/latest/download/having5548-dsh-backup.tgz`(无版本号文件名),但 Release 只上传过带版本号的 `having5548-dsh-backup-X.Y.Z.tgz`,该命令实际 404。从 0.5.1 起 Release 同时上传两种命名(通用名 + 带版本号),命令恢复可用。
+
+## [0.5.0] - 2026-09-30
+
+> 补记:0.5.0 发版时未按规则写条目,此处按当次实际改动补记,代码以 tag v0.5.0 为准。
+
+### 兼容
+- **适配新一代 Electron 桌面端**:profile 解析改为 `resolveProfileName()`(`DSH_PROFILE` 环境变量 → `--profile` 参数 → 回落 `web`),不再硬编码 profile 名;新一代安装包(`DeepSeek Harness.exe`)的 dsh 核心位于 `resources/app.asar(.unpacked)`。
+
 ## [0.4.0] - 2026-09-26
 
 ### 兼容
@@ -98,8 +113,10 @@ _(把下一次改动的条目写在这里,发版时把标题改成版本号与�
 - **安全**:暂存区 + 逐文件 CRC32 校验 + manifest sha256 + 原子提交 + 失败回滚,被替换文件保留 `.bak-dshbackup-<时间戳>`;formatVersion 更新的备份明确拒绝
 - **兼容**:payload 未知子目录忽略并告警;跨 Windows / macOS / Linux;仅依赖 schemastery
 
-[未发布]: https://github.com/having5548/dsh-backup/compare/v0.4.0...HEAD
-[0.4.0]: https://github.com/having5548/dsh-backup/releases/tag/v0.4.0
+[未发布]: https://github.com/CeruleanCode/dsh-backup/compare/v0.5.1...HEAD
+[0.5.1]: https://github.com/CeruleanCode/dsh-backup/releases/tag/v0.5.1
+[0.5.0]: https://github.com/CeruleanCode/dsh-backup/releases/tag/v0.5.0
+[0.4.0]: https://github.com/CeruleanCode/dsh-backup/releases/tag/v0.4.0
 [0.3.1]: https://github.com/having5548/dsh-backup/releases/tag/v0.3.1
 [0.3.0]: https://github.com/having5548/dsh-backup/releases/tag/v0.3.0
 [0.2.3]: https://github.com/having5548/dsh-backup/releases/tag/v0.2.3

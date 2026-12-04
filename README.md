@@ -6,7 +6,7 @@
 
 ![Version](https://img.shields.io/badge/version-0.3.0-4c7ef3?style=flat-square)
 ![Format](https://img.shields.io/badge/format-DshBackup%20v1-2b6cb0?style=flat-square)
-![CI](https://github.com/having5548/dsh-backup/actions/workflows/ci.yml/badge.svg?style=flat-square)
+![CI](https://github.com/CeruleanCode/dsh-backup/actions/workflows/ci.yml/badge.svg?style=flat-square)
 ![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-0078d6?style=flat-square)
 ![License](https://img.shields.io/badge/license-MIT-green?style=flat-square)
 ![Dependencies](https://img.shields.io/badge/dependencies-1%20(schemastery)-9cf?style=flat-square)
@@ -35,7 +35,7 @@ dsh plugin --profile web add @having5548/dsh-backup
 或从 GitHub Release 安装：
 
 ```bash
-dsh plugin --profile web add https://github.com/having5548/dsh-backup/releases/latest/download/having5548-dsh-backup.tgz
+dsh plugin --profile web add https://github.com/CeruleanCode/dsh-backup/releases/latest/download/having5548-dsh-backup.tgz
 ```
 
 本地开发 / 打包：
